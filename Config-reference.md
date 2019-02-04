@@ -19,8 +19,7 @@ By default Q::Shell will look for a `qshellrc` config file in `~/.config`.
 ### Panel
 
  * `Type`: must be `Panel`
- * `Width`, `Height`: dimensions of panel in percentage of screen dimensions
-    * add `px` suffix to specify dimensions in pixels.
+ * `Width`, `Height`: dimensions of panel in percentage of screen dimensions (add `px` suffix to specify dimensions in pixels)
  * `Position`: position of layout in screen, specified in integer:
     * 0: Left
     * 1: Top
@@ -33,7 +32,8 @@ By default Q::Shell will look for a `qshellrc` config file in `~/.config`.
     * 3: BottomToTop
  * `Transparent` (default: `false`): whether panel should be transparent
  * `DisplayShadow` (default: `true`): whether panel should display shadow. (Displays below the panel and windows)
- * `OffsetTop`, `OffsetLeft`, `OffsetRight`, `OffsetBottom`: offset in screen in percentages
+ * `OffsetTop`, `OffsetLeft`, `OffsetRight`, `OffsetBottom`: offset in screen in percentages (add `px` suffix to specify dimensions in pixels)
+ * `BorderRadius`: rounds the corners of the panel by specified pixels.
  * `Struts` (default: `true`): whether the panel should be sticky when in contact with a window.
  * `Widgets`: comma separated list of widget names
     * `stretch` will always add a dynamically sized stretch widget to the panel
