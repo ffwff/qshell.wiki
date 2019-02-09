@@ -6,6 +6,8 @@ By default Q::Shell will look for a `qshellrc` config file in `~/.config`.
 
  * `Panels`: a comma separated list of the Panels you defined
  * `Stylesheet`: relative path to stylesheet to load
+ * `WmManagePanels` (default: `false`): the window manager should not handle panels (workaround for i3)
+ * `WmManageDialogs` (default: `false`): the window manager should not handle dialogs (workaround for i3)
 
 ### Q::Desktop
 
@@ -14,6 +16,9 @@ By default Q::Shell will look for a `qshellrc` config file in `~/.config`.
 ### Q::Dash
 
  * `Width`, `Height`: dimensions of Dash in percentage of screen width and height respectively.
+ * `SearchBelow` (default: `false`): whether the search box should appear below applications.
+ * `OffsetTop`, `OffsetLeft`: absolute offset of Dash in pixels **(subject to change)**.
+ * `WmManage`: whether the window manager should manage the Dash (workaround for i3).
 
 ## Panel
 
@@ -37,6 +42,8 @@ By default Q::Shell will look for a `qshellrc` config file in `~/.config`.
  * `Widgets`: comma separated list of widget names
     * `stretch` will always add a dynamically sized stretch widget to the panel
     * `stretch=n` will always add a dynamically sized stretch widget  with ratio `n` to the panel
+ * `AlwaysTop` (default: `false`): the panel should always be on top
+ * `AlwaysBottom` (default: `false`): the panel should always be on bottom
 
 ## Widgets
 
@@ -82,7 +89,8 @@ Pulseaudio volume controls.
 
  * `Type`: must be `Volume`
  * `IconHigh`, `IconMedium`, `IconLow`, `IconMuted`: icon of button to display in specified volume states.
- * `Size`: size of icon pin pixels
+ * `Size`: size of icon in pixels
+ * `ShowLabel`: shows the current volume next to the icon
 
 ### Date
 
@@ -121,6 +129,7 @@ A user specified button.
 A user specified label
 
  * `Type`: must be `Label`
+ * `Fifo` (default: `false`): Enables FiFo mode for label script. The label's script should write to stdout and flush the output by writing `[flush]` to stderr.
  * (see Button for more configuration values)
 
 Label's text can also be specified in a subset of HTML. (See [Qt's reference](http://doc.qt.io/archives/qt-5.5/richtext-html-subset.html#using-html-markup-in-text-widgets))
