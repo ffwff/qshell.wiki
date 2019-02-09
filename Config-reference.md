@@ -16,6 +16,7 @@ By default Q::Shell will look for a `qshellrc` config file in `~/.config`.
 ### Q::Dash
 
  * `Width`, `Height`: dimensions of Dash in percentage of screen width and height respectively.
+ * `SlidePosition`: how the Dash should slide in (KWin only), specified in integer.
  * `SearchBelow` (default: `false`): whether the search box should appear below applications.
  * `OffsetTop`, `OffsetLeft`: absolute offset of Dash in pixels **(subject to change)**.
  * `WmManage`: whether the window manager should manage the Dash (workaround for i3).
