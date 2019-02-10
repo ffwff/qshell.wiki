@@ -12,6 +12,7 @@ By default Q::Shell will look for a `qshellrc` config file in `~/.config`.
 ### Q::Desktop
 
  * `Background`: absolute path to background to set
+ * `Visible` (default: `true`): whether the desktop should be shown (workaround for i3)
 
 ### Q::Dash
 
