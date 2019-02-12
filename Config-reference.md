@@ -6,8 +6,8 @@ By default Q::Shell will look for a `qshellrc` config file in `~/.config`.
 
  * `Panels`: a comma separated list of the Panels you defined
  * `Stylesheet`: relative path to stylesheet to load
- * `WmManagePanels` (default: `false`): the window manager should not handle panels (workaround for i3)
- * `WmManageDialogs` (default: `false`): the window manager should not handle dialogs (workaround for i3)
+ * `WmManagePanels` (default: `true`): the window manager should not handle panels (workaround for i3)
+ * `WmManageDialogs` (default: `true`): the window manager should not handle dialogs (workaround for i3)
 
 ### Q::Desktop
 
