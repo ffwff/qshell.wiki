@@ -46,6 +46,7 @@ By default Q::Shell will look for a `qshellrc` config file in `~/.config`.
     * `stretch=n` will always add a dynamically sized stretch widget  with ratio `n` to the panel
  * `AlwaysTop` (default: `false`): the panel should always be on top
  * `AlwaysBottom` (default: `false`): the panel should always be on bottom
+ * `StretchMask` (default: `false`): mask out stretch widgets (**NOTE**: doesn't work with `BorderRadius`)
 
 ## Widgets
 
